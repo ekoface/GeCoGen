@@ -1,0 +1,588 @@
+{
+    "image_objects": [
+        {
+            "categorie": " big sunglasses",
+            "colors": [
+                "black"
+            ],
+            "super_category": "accessory"
+        },
+        {
+            "categorie": "speaker",
+            "colors": [
+                "red"
+            ],
+            "super_category": "electronics"
+        },
+        {
+            "categorie": "apple",
+            "colors": [
+                "red",
+                "green"
+            ],
+            "super_category": "fruit"
+        },
+        {
+            "categorie": "a tire",
+            "colors": [
+                "black"
+            ],
+            "super_category": "vehicle parts"
+        },
+        {
+            "categorie": "banana",
+            "colors": [
+                "yellow",
+                "all black"
+            ],
+            "super_category": "fruit"
+        },
+        {
+            "categorie": "bee",
+            "colors": [
+                "yellow"
+            ],
+            "super_category": "insect"
+        },
+        {
+            "categorie": "crow",
+            "colors": [
+                "black"
+            ],
+            "super_category": "bird"
+        },
+        {
+            "categorie": "cat",
+            "colors": [
+                "orange"
+            ],
+            "super_category": "land animal"
+        },
+        {
+            "categorie": "biscuit",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "biscuit"
+        },
+        {
+            "categorie": "toy boat",
+            "colors": [
+                "red",
+                "blue"
+            ],
+            "super_category": "see vehicle"
+        },
+        {
+            "categorie": "bottle",
+            "colors": [
+                "brown",
+                "green",
+                "blue"
+            ],
+            "super_category": "bottle"
+        },
+        {
+            "categorie": "bottle cap",
+            "colors": [
+                "red",
+                "blue",
+                "black"
+            ],
+            "super_category": "bottle cap"
+        },
+        {
+            "categorie": "bowl",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "dishware"
+        },
+        {
+            "categorie": "bread roll",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "bread"
+        },
+        {
+            "categorie": "buffalo",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "land animal"
+        },
+        {
+            "categorie": "bullet",
+            "colors": [
+                "gold"
+            ],
+            "super_category": "ammunition"
+        },
+        {
+            "categorie": "camel",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "land animal"
+        },
+        {
+            "categorie": "cap",
+            "colors": [
+                "red",
+                "blue"
+            ],
+            "super_category": "clothing"
+        },
+        {
+            "categorie": "toy car",
+            "colors": [
+                "red",
+                "blue"
+            ],
+            "super_category": "land vehicle"
+        },
+        {
+            "categorie": "cassette",
+            "colors": [
+                "black"
+            ],
+            "super_category": "media"
+        },
+        {
+            "categorie": "cement bag",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "building material"
+        },
+        {
+            "categorie": "chair",
+            "colors": [
+                "black",
+                "red"
+            ],
+            "super_category": "furniture"
+        },
+        {
+            "categorie": "chicken wing",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "food"
+        },
+        {
+            "categorie": "clam",
+            "colors": [
+                "gray"
+            ],
+            "super_category": "seafood"
+        },
+        {
+            "categorie": "coin",
+            "colors": [
+                "gold",
+                "silver"
+            ],
+            "super_category": "currency"
+        },
+        {
+            "categorie": "cow",
+            "colors": [
+                "black"
+            ],
+            "super_category": "land animal"
+        },
+        {
+            "categorie": "tennis ball",
+            "colors": [
+                "yellow",
+                "blue"
+            ],
+            "super_category": "ball"
+        },
+        {
+            "categorie": "penguin",
+            "colors": [
+                "white"
+            ],
+            "super_category": "bird"
+        },
+        {
+            "categorie": "sheep",
+            "colors": [
+                "black"
+            ],
+            "super_category": "land animal"
+        },
+        {
+            "categorie": "shirt",
+            "colors": [
+                "blue",
+                "red",
+                "black"
+            ],
+            "super_category": "clothing"
+        },
+        {
+            "categorie": "nightstand",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "furniture"
+        },
+        {
+            "categorie": "swan",
+            "colors": [
+                "white"
+            ],
+            "super_category": "bird"
+        },
+        {
+            "categorie": "crayon",
+            "colors": [
+                "green",
+                "yellow"
+            ],
+            "super_category": "stationery"
+        },
+        {
+            "categorie": "croissant",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "bread"
+        },
+        {
+            "categorie": "cup",
+            "colors": [
+                "blue",
+                "black"
+            ],
+            "super_category": "dishware"
+        },
+        {
+            "categorie": "cupcake",
+            "colors": [
+                "pink"
+            ],
+            "super_category": "dessert"
+        },
+        {
+            "categorie": "deer",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "land animal"
+        },
+        {
+            "categorie": "elephant",
+            "colors": [
+                "gray"
+            ],
+            "super_category": "land animal"
+        },
+        {
+            "categorie": "fish",
+            "colors": [
+                "silver",
+                "blue",
+                "gold"
+            ],
+            "super_category": "water animal"
+        },
+        {
+            "categorie": "flamingo",
+            "colors": [
+                "pink"
+            ],
+            "super_category": "bird"
+        },
+        {
+            "categorie": "flowerpot",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "flowerpot"
+        },
+        {
+            "categorie": "goat",
+            "colors": [
+                "white",
+                "black"
+            ],
+            "super_category": "land animal"
+        },
+        {
+            "categorie": "Pair of cherries",
+            "colors": [
+                "red"
+            ],
+            "super_category": "fruit"
+        },
+        {
+            "categorie": "lego hause",
+            "colors": [
+                "red"
+            ],
+            "super_category": "toy"
+        },
+        {
+            "categorie": "headphones",
+            "colors": [
+                "black"
+            ],
+            "super_category": "accessory"
+        },
+        {
+            "categorie": "grape",
+            "colors": [
+                "green"
+            ],
+            "super_category": "fruit"
+        },
+        {
+            "categorie": "hot air balloon",
+            "colors": [
+                "red",
+                "blue"
+            ],
+            "super_category": "air vehicle"
+        },
+        {
+            "categorie": "jean",
+            "colors": [
+                "blue",
+                "black"
+            ],
+            "super_category": "clothing"
+        },
+        {
+            "categorie": "kitchen towel",
+            "colors": [
+                "blue",
+                "red"
+            ],
+            "super_category": "textile"
+        },
+        {
+            "categorie": "lighter",
+            "colors": [
+                "black",
+                "silver"
+            ],
+            "super_category": "tool"
+        },
+        {
+            "categorie": "lipstick",
+            "colors": [
+                "red"
+            ],
+            "super_category": "cosmetic"
+        },
+        {
+            "categorie": "macaron",
+            "colors": [
+                "blue",
+                "yellow"
+            ],
+            "super_category": "dessert"
+        },
+        {
+            "categorie": "match",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "tool"
+        },
+        {
+            "categorie": "meat skewer",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "food"
+        },
+        {
+            "categorie": "milk carton",
+            "colors": [
+                "blue"
+            ],
+            "super_category": "container"
+        },
+        {
+            "categorie": "orange",
+            "colors": [
+                "orange"
+            ],
+            "super_category": "fruit"
+        },
+        {
+            "categorie": "pencil",
+            "colors": [
+                "yellow"
+            ],
+            "super_category": "stationery"
+        },
+        {
+            "categorie": "pepper",
+            "colors": [
+                "red",
+                "yellow"
+            ],
+            "super_category": "vegetable"
+        },
+        {
+            "categorie": "pigeon",
+            "colors": [
+                "white"
+            ],
+            "super_category": "bird"
+        },
+        {
+            "categorie": "chocolate bar",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "snack chocolate"
+        },
+        {
+            "categorie": "potato chip",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "snack"
+        },
+        {
+            "categorie": "sausage",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "food"
+        },
+        {
+            "categorie": "screw",
+            "colors": [
+                "silver"
+            ],
+            "super_category": "hardware"
+        },
+        {
+            "categorie": "blue jay",
+            "colors": [
+                "blue"
+            ],
+            "super_category": "bird"
+        },
+        {
+            "categorie": "shallot",
+            "colors": [
+                "red"
+            ],
+            "super_category": "vegetable"
+        },
+        {
+            "categorie": "shoe",
+            "colors": [
+                "black",
+                "brown"
+            ],
+            "super_category": "footwear"
+        },
+        {
+            "categorie": "spoon",
+            "colors": [
+                "silver",
+                "gold"
+            ],
+            "super_category": "utensil"
+        },
+        {
+            "categorie": "strawberry",
+            "colors": [
+                "red"
+            ],
+            "super_category": "fruit"
+        },
+        {
+            "categorie": "tomato",
+            "colors": [
+                "red"
+            ],
+            "super_category": "fruit"
+        },
+        {
+            "categorie": "tree log",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "wood"
+        },
+        {
+            "categorie": "watch",
+            "colors": [
+                "silver",
+                "gold"
+            ],
+            "super_category": "accessory"
+        },
+        {
+            "categorie": "watermelon slice",
+            "colors": [
+                "red"
+            ],
+            "super_category": "fruit"
+        },
+        {
+            "categorie": "backpack",
+            "colors": [
+                "black",
+                "red"
+            ],
+            "super_category": "accessory"
+        },
+        {
+            "categorie": "zebra",
+            "colors": [
+                "black"
+            ],
+            "super_category": "land animal"
+        },
+       
+        {
+            "categorie": "baseball glove",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "sports equipment"
+        },
+        {
+            "categorie": "snail",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "insect"
+        },
+        {
+            "categorie": "rubber duck",
+            "colors": [
+                "yellow"
+            ],
+            "super_category": "toy"
+        },
+        {
+            "categorie": "teddy bear",
+            "colors": [
+                "brown",
+                "black"
+            ],
+            "super_category": "toy"
+        },
+        {
+            "categorie": "mushroom",
+            "colors": [
+                "brown"
+            ],
+            "super_category": "fungi"
+        }
+    ]
+}
